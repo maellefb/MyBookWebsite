@@ -1,0 +1,346 @@
+/*
+Likes (Blue page),
+CSS settings for blue pages
+*/
+
+h1
+{
+    font-size: 2.5vw;
+}
+
+.Likes
+{
+    background-image:url("../assets/AboutMe/Papee.png") ;
+    background-size: cover;
+    height: 12vw;
+    width: 30vw;
+   display: flex;
+        flex-direction: row;
+    top: 9vw;
+    left: 13vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+}
+
+.Likes p
+{
+    font-size: 1.2vw;
+    font-weight: bold;
+}
+
+.Likes > div > div
+{
+    margin-top: 2.7vw;
+}
+
+.Likes > div
+{
+    margin-left: -4vw;
+    margin-top: 1vw;
+    display: flex;
+    flex-direction: row;
+}
+
+.Likes > h1
+{
+    font-size: 1.7vw;
+    margin-left: 7vw;
+    margin-top: 2vw;
+}
+
+
+/*
+Favorite Tools
+Yellow post-it settings
+*/
+
+.FavoriteTools
+{
+    background-image:url("../assets/AboutMe/Post-it.png") ;
+    background-size: cover;
+    width: 18vw;
+    height: 18vw;
+    display: flex;
+    flex-direction: column;
+    top: 23vw;
+    left: 21vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+}
+
+.FavoriteTools > p
+{
+    font-size: 1.5vw;
+    margin-top: 2.5vw;
+    margin-left: 3vw;
+}
+
+/*
+Logos of my favorite tools
+
+*/
+
+.Logos
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-left: 3vw;
+    margin-top:  -1.45vw;
+}
+
+.Logo
+{
+    background-size: cover;
+    height: 4vw;
+    width: 4vw;
+}
+
+.LogoContainer
+{
+    margin-left: -3vw;
+}
+
+.LogoContainer p
+{
+    font-size: 1vw;
+    margin-top: -0.4vw;
+    margin-left: 1vw;
+}
+
+/*
+Specific Logo container
+    CICD: pipelines
+    Pixquare: pixel art program
+
+*/
+
+#CiCd
+{
+    margin-left: 1.8vw;
+    background-image:url("../assets/AboutMe/CiCd.png") ;
+}
+
+#CiCdText
+{
+    margin-left: 2.7vw;
+}
+
+#Pixquare
+{
+    background-image:url("../assets/AboutMe/Pixquare.png") ;
+}
+
+#React
+{
+    background-image:url("../assets/AboutMe/React.png") ;
+}
+
+#Godot
+{
+    background-image:url("../assets/AboutMe/Godot.png") ;
+}
+
+#UnrealEngine
+{
+    background-image:url("../assets/AboutMe/UnrealEngine.png") ;
+}
+
+
+
+/*
+About me Blurb:
+white paper with grey lines
+*/
+
+.Blurb
+{
+    background-image:url("../assets/AboutMe/Paper.png") ;
+    background-size: cover;
+    width: 22vw;
+    height: 12vw;
+    font-size: 0.5vw;
+    top: 7vw;
+    left: 41vw;
+    transform: translate(-50%, -50%) ;
+    position: absolute;
+    font-weight: bold;
+
+}
+
+.SpacingFirstLine
+{
+    margin-top: 0.9vw;
+    padding-left: 1.9vw;
+    font-size: 1vw;
+
+}
+
+.Spacing
+{
+    margin-top: -1vw;
+    padding-left: 1.9vw;
+    font-size: 1vw;
+}
+
+
+/*
+Pixtures:
+two polaroid pictures
+*/
+
+.Picture
+{
+    background-image:url("../assets/AboutMe/PolaroidPix.png") ;
+    background-size: cover;
+    height: 12vw;
+    width: 10vw;
+}
+
+#Pix
+{
+    background-image:url("../assets/AboutMe/PixPic.png") ;
+    top: 6vw;
+    left: 56vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    z-index: 999;
+}
+
+#Real
+{
+    background-image:url("../assets/AboutMe/RealPic.png") ;
+    top: 21vw;
+    left: 8vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+}
+
+
+/*
+Experience
+Movie tape
+*/
+
+.Experience
+{
+    background-image:url("../assets/AboutMe/FilmTape.png") ;
+    background-size: cover;
+    width: 30vw;
+    height: 12vw;
+    top: 19vw;
+    left: 45vw;
+    transform: translate(-50%, -50%) skewY(15deg);
+    position: absolute;
+    z-index: 999;
+}
+
+
+.ExperienceContainer
+{
+    margin-top: 1vw;
+    display: flex;
+    flex-direction: row;
+    color: rgba(208, 179, 137, 1);
+
+}
+.Experience h2
+{
+    font-size: 1vw;
+    font-weight: normal;
+}
+
+.Experience h1
+{
+    font-size: 1.5vw;
+}
+
+.Experience p
+{
+    font-size: 0.9vw;
+}
+
+
+/*
+Different squares of experience
+*/
+
+#Concordia
+{
+margin-left: 1vw;
+}
+#Concordia h2, #Concordia p
+{
+    margin-left: 0.1vw;
+    margin-right: -0.1vw;
+    margin-top: -0.5vw;
+}
+
+#BNC h1
+{
+    margin-left: 1.5vw;
+}
+
+#BNC h2, #BNC p
+{
+    margin-left: 2vw;
+    margin-top:  -1vw;
+    padding-right: 1vw;
+}
+
+#TBC
+{
+    color: rgb(0, 0, 0);
+}
+
+
+ #TBC p
+{
+    margin-top:  -1vw;
+}
+
+#PPF
+{
+    margin-left: 1vw;
+    margin-top: 0.4vw;
+}
+
+
+/*
+Flags
+
+*/
+
+#Flags
+{
+    display: flex;
+    flex-direction: row;
+    height: 10vw;
+    width: 10vw;
+}
+
+#Queb
+{
+    background-image:url("../assets/AboutMe/QuebFlag.png") ;
+    background-size: cover;
+    height: 6.5vw;
+    width: 6.5vw;
+    top: 26vw;
+    left: 35vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+
+}
+
+#France
+{
+    background-image:url("../assets/AboutMe/FranceFlag.png") ;
+    background-size: cover;
+    height: 7vw;
+    width: 7vw;
+    top: 28vw;
+    left: 41vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+
+}

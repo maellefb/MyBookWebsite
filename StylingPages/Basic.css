@@ -1,0 +1,231 @@
+/*This is the Css with all the basic characteristics for the pages*/
+
+/*Font info*/
+*
+{
+    font-family: Pixel;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+@font-face {
+    font-family: Pixel;
+    src: url("../assets/MedodicaRegular.otf") ;
+}
+
+
+.OpenBookPageTemplate
+{
+    background-image: url("src/assets/BackgroundDraft1.png");
+    background-size: cover;
+    width: 100vw;
+    height: 100vw;
+    overflow: hidden;
+}
+
+/*Main Open Book*/
+.OpenBook
+{
+    width:100vw;
+    height: 50vw;
+    background-image: url("../assets/OpenBook.png");
+    background-size: cover;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+    container-type: inline-size;
+
+}
+
+/*Top tabs*/
+
+.LinkTabs
+{
+    top: 7.4vw;
+    left: 23vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    gap: 1.5vw;
+}
+
+
+.LinkTabs > a
+{
+   width: 10vw;
+    height: 10vw;
+    background-size: cover;
+
+}
+
+.Github:hover
+{
+    background-image: url("../assets/Tabs/GitHubHover.png");
+}
+
+.Linkedin:hover
+{
+    background-image: url("../assets/Tabs/LinkedInHover.png");
+}
+
+.Github
+{
+    background-image: url("../assets/Tabs/Github.png");
+    margin-right: -5vw;
+}
+
+.Linkedin
+{
+    background-image: url("../assets/Tabs/LinkedIn.png");
+}
+
+
+
+/*Side Bar*/
+
+.sideBar
+{
+    position: absolute;
+    left:81.7vw;
+    top: 24vw;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.sideBar > a
+{
+    display: block;
+    height: 9vw;
+    width: 13vw;
+    margin-top: -1vw;
+    background-size: cover;
+    text-align: center;
+    text-decoration: none;
+    color:inherit;
+}
+
+.sideBar > a:hover
+{
+    transform:scale(1.2);
+}
+
+.sideBar > a >p
+{
+    margin-top:5vw;
+    font-size: 1.2vw;
+    align-self: center;
+}
+
+
+.TabRed
+{
+    background-image: url("../assets/Tabs/TabRed.png");
+}
+
+.TabGreen
+{
+    background-image: url("../assets/Tabs/TabGreen.png");
+}
+
+.TabBlue
+{
+    background-image: url("../assets/Tabs/TabBlue.png");
+}
+
+.TabYellow
+{
+    background-image: url("../assets/Tabs/TabYellow.png");
+}
+
+
+/*The content of the page*/
+
+.Content
+{
+    left: 52vw;
+    top: 31vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    height: 40vw;
+    width: 70vw;
+}
+
+
+
+.container
+{
+    display:  flex;
+    flex-direction: row;
+}
+
+.Page1, .Page2
+{
+    width: 28vw;
+
+}
+
+.Page2
+{
+    margin-left: 4vw;
+}
+
+/*Left and right arrow*/
+
+
+.Arrows
+{
+    display: flex;
+    flex-direction: row;
+    top: 39vw;
+    left: 47vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    gap: 1vw;
+}
+
+.Arrows > div
+{
+    width:7vw;
+    height: 7vw;
+    background-size: cover;
+}
+
+.Arrows > div:hover
+{
+    transform:scale(1.2);
+}
+
+
+.nextPageR
+{
+    margin-left: 47vw;
+    background-image: url("../assets/RArrow.png");
+}
+
+.nextPageL
+{
+    background-image: url("../assets/LArrow.png");
+
+}
+
+.Arrows > div.disabled {
+    opacity: 0;
+    pointer-events: none;
+    transform: none;
+}
+
+
+
+

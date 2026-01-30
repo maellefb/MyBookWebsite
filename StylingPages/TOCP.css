@@ -1,0 +1,36 @@
+
+p
+{
+    font-size: 1.1vw;
+}
+
+
+.Section
+{
+    font-size: 1.2vw;
+    color: black;
+
+}
+.SubSection
+{
+    font-size: 1.2vw;
+    color: black;
+    margin-left: clamp(24px, 4.5vw, 60px);
+}
+
+.ListOfContents
+{
+    text-decoration: none;
+}
+
+.Section:hover, .SubSection:hover
+{
+    color: rgba(75, 41, 37, 1);
+    font-size: 1.25vw;
+}
+
+.Section, .SubSection { transition: color .15s ease, transform .12s ease; }
+ .Section:hover, .SubSection:hover
+ { color: rgba(75, 41, 37, 1);
+     transform: translateX(2px)
+     scale(1.02); }

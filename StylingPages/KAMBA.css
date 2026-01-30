@@ -1,0 +1,142 @@
+h2
+{
+    margin-top: -1.5vw;
+    font-size: 2vw ;
+}
+
+h3
+{
+    margin-left: 2.3vw;
+    margin-top: 1.8vw;
+    font-size: 1.3vw ;
+}
+
+h4
+{
+    margin-left: 1vw;
+    margin-top: 2vw;
+    font-size: 1.1vw ;
+}
+
+
+
+.PlainFrame
+{
+    top: 13vw;
+    left: 14vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    background-image:url("../assets/Kamba/KambaFramePlain.png") ;
+    background-size: cover;
+    height: 16vw;
+    width: 32vw;
+}
+
+.PlainFrame p
+{
+    font-size: 0.9vw;
+    padding: 3vw ;
+    padding-left: 0.5vw;
+    padding-right: 8vw;
+   margin-top: -3.9vw;
+    margin-left: 2vw;
+}
+
+.SmallFrame
+{
+    background-image:url("../assets/Kamba/SmallFrame.png") ;
+    background-size: cover;
+    height: 10vw;
+    width: 10vw;
+}
+
+.SmallFrame p
+{
+    padding-left: 1vw;
+    padding-right: 1vw;
+    margin-top: -1vw;
+}
+
+
+#Frame1
+{
+    top:25.5vw;
+    left: 9vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+}
+
+#Frame2
+{
+    height: 11vw;
+    width: 11.5vw;
+    top:25.5vw;
+    left: 21vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+}
+
+
+
+.WindowFrame
+{
+
+    background-image:url("../assets/Kamba/KambaFrame.png") ;
+    background-size: cover;
+    height: 17vw;
+    width: 31vw;
+}
+
+#WFrame1
+{
+    transform: translate(-50%, -50%);
+    position: absolute;
+    top: 7vw;
+    left: 45vw;
+
+}
+
+#WFrame2
+{
+    transform: translate(-50%, -50%);
+    position: absolute;
+    top: 22vw;
+    left: 46vw;
+
+}
+
+#SnailState
+{
+    background-image:url("../assets/Kamba/SnailGifState.gif") ;
+    background-size: cover;
+    height: 7vw;
+    width: 5.5vw;
+    margin-left: 17vw ;
+    margin-top: 2.9vw;
+
+}
+
+#Snail
+{
+    background-image:url("../assets/Kamba/KatWalk.gif") ;
+    background-size: cover;
+    height: 6.5vw;
+    width: 6.5vw;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    top: 9.5vw;
+    left: 19.7vw;
+
+
+}
+
+.textDescriptions
+{
+    transform: translate(-50%, -50%);
+    position: absolute;
+    padding: 8vw ;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    top: 9.5vw;
+    left: 7.5vw;
+}
